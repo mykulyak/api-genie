@@ -20,7 +20,7 @@ body:
     attributes:
       label: Page
       description: The address of the page, with the heading if the problem is in one section.
-      placeholder: "https://apigenie.pl/docs/reference/cli/lint#rulesets"
+      placeholder: "https://api-genie.dev/docs/reference/cli/lint#rulesets"
     validations:
       required: true
   - type: dropdown
