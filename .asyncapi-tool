@@ -2,8 +2,8 @@
   "title": "API Genie",
   "description": "Lint, diff, mock, contract-test and generate code for AsyncAPI 3 alongside OpenAPI, GraphQL and Protobuf, from one set of free native binaries. Validates Kafka, AMQP and MQTT 5 traffic against the spec.",
   "links": {
-    "websiteUrl": "https://apigenie.pl",
-    "docsUrl": "https://apigenie.pl/docs/quickstart",
+    "websiteUrl": "https://api-genie.dev",
+    "docsUrl": "https://api-genie.dev/docs/quickstart",
     "repoUrl": "https://github.com/mykulyak/api-genie"
   },
   "filters": {
